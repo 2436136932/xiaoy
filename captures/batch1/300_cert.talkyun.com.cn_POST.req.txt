@@ -1,0 +1,14 @@
+
+==============================================================================
+[300] 13:46:14  POST http://cert.talkyun.com.cn/ad-api/cert/updatebehaviorCert
+==============================================================================
+--- 请求头 ---
+  Accept: application/json
+  Content-Type: application/x-www-form-urlencoded
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; 2509FPN0BC Build/UQ1A.240205.11021056)
+  Host: cert.talkyun.com.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+  Content-Length: 115
+--- 请求体 ---
+si=a16c49cb3f6443ac8cdec86e6286a750&sign=e2fe4e77b48d12e1ff05960f2f62205e&pi=1hm5335366qbhd0u18260ff08rw1xlq14l1zt8

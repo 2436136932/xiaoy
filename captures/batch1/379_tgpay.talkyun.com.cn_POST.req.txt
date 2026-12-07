@@ -1,0 +1,12 @@
+
+==============================================================================
+[379] 11:05:24  POST https://tgpay.talkyun.com.cn/tw-sdk/sdk-api/user/recordTerminal
+==============================================================================
+--- 请求头 ---
+  Content-Length: 328
+  Content-Type: application/x-www-form-urlencoded
+  Host: tgpay.talkyun.com.cn
+  Connection: Keep-Alive
+  User-Agent: Apache-HttpClient/UNAVAILABLE (java 1.4)
+--- 请求体 ---
+head=C2AADAA23B2D1DB95AD4F18BA6BAF35FD4C3127E361C909A1E68365A998B3E67E309847F81C45A74D7A8BADB8D498746AEEC39DEA89B9737&userTerminal=C2AADAA23B2D1DB95AD4F18BA6BAF35FD4C3127E361C909A1F1AFF85984C1582F7DAB272A8D63B857B80C3714291F20A6D7C736753F3BF569C8AB86E011CC7B5E206F17B064F0D1FFF18F4275DF43C1B&md5=b6fcdcc1883c05847d848017fea0efed

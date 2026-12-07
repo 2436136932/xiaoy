@@ -1,0 +1,11 @@
+
+==============================================================================
+[2] 09:09:30  GET http://profileintelligent.ditwan.cn/new_pvz2_android/com.popcap.pvz2cthdbk/pvz2_m.txt
+==============================================================================
+--- 请求头 ---
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 16; PKR110 Build/AP3A.240617.008)
+  Host: profileintelligent.ditwan.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+--- 请求体 ---
+  (空)

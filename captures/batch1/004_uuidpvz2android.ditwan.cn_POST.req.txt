@@ -1,0 +1,26 @@
+
+==============================================================================
+[4] 09:34:07  POST http://uuidpvz2android.ditwan.cn:8080/gate
+==============================================================================
+--- 请求头 ---
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; 2509FPN0BC Build/UQ1A.240205.11021056)
+  Content-Type: multipart/form-data; boundary=_{{}}_
+  Content-Length: 362
+  eu: 
+  Host: uuidpvz2android.ditwan.cn:8080
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+--- 请求体 ---
+--_{{}}_
+Content-Disposition: form-data; name="req"
+
+C10001
+--_{{}}_
+Content-Disposition: form-data; name="e"
+
+nRc5jQUHHrlfil0sZzMi8oCWF0J0VuPn31k-y1kWc2uEoR1HOiaTh3pMh3s5nsnRpbbNuYvo4wgdl2Fn2sbTJfcx_uTCfXF57tuYRnMrNvHj0t_Am7ctj7Q8hfZqU8-V0weIBl0eqjR5BvYCINNBODWpDfk3lSZaZ6WyQEw2KYo,
+--_{{}}_
+Content-Disposition: form-data; name="ev"
+
+3
+--_{{}}_--

@@ -1,0 +1,16 @@
+
+==============================================================================
+[499] 15:08:28  POST https://pvzu.ditwan.cn/user/login
+==============================================================================
+--- 请求头 ---
+  Authorization: 
+  x-timestamp: 1795763308
+  x-sign: 5ce7e6245c86e2348f33987ca5172550
+  Content-Type: application/json; charset=utf-8
+  Content-Length: 488
+  Host: pvzu.ditwan.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+  User-Agent: okhttp/4.9.3
+--- 请求体 ---
+{"account":"160188963","phone":"-1","login_type":3,"token":"<JWT>","code":"-1","password":"-1","app_id":1001,"channel_id":208,"device_type":1,"device_id":"2c018c930d8c1f75","sdk_version":"4.2.81895","device_name":"REDMI 25102RKBEC"}

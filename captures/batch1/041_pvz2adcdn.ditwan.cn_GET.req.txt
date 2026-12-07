@@ -1,0 +1,11 @@
+
+==============================================================================
+[41] 09:41:03  GET https://pvz2adcdn.ditwan.cn/hotupdate/ad/level_shipping/4.2.8/22840f84df1640f22391ac5570036aebc5cd881efe4284081de38130999cc25b_md5.txt
+==============================================================================
+--- 请求头 ---
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; 2509FPN0BC Build/UQ1A.240205.11021056)
+  Host: pvz2adcdn.ditwan.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+--- 请求体 ---
+  (空)

@@ -1,0 +1,11 @@
+
+==============================================================================
+[234] 13:38:52  GET https://pvzu.ditwan.cn/news/notice?cid=208&version=4.0.0&timestamp=1795757931
+==============================================================================
+--- 请求头 ---
+  Host: pvzu.ditwan.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+  User-Agent: okhttp/4.9.3
+--- 请求体 ---
+  (空)

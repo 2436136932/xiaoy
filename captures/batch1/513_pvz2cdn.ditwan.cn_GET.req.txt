@@ -1,0 +1,11 @@
+
+==============================================================================
+[513] 15:08:37  GET https://pvz2cdn.ditwan.cn/ad/res_shipping/file_list.txt
+==============================================================================
+--- 请求头 ---
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 9; 25102RKBEC Build/PQ3B.190801.11251459)
+  Host: pvz2cdn.ditwan.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+--- 请求体 ---
+  (空)

@@ -1,0 +1,13 @@
+
+==============================================================================
+[142] 13:29:39  POST https://pvz2androidtga.talkyun.com.cn/pvz2h5logs/tologs
+==============================================================================
+--- 请求头 ---
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; 2509FPN0BC Build/UQ1A.240205.11021056)
+  Content-Type: application/json
+  Host: pvz2androidtga.talkyun.com.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+  Content-Length: 177
+--- 请求体 ---
+{"key":"10108","message":"2026-11-27 13:29:40|10108|Android|ed9738f8083472dcad414a64ea4b37bc_30_emu|884521967|ecfe8cf5370d4053b04c3dbd2c07db1a|com.popcap.pvz2cthdbk_||4.2.8||6"}

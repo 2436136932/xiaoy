@@ -1,0 +1,14 @@
+
+==============================================================================
+[526] 15:08:38  POST http://cert.talkyun.com.cn/ad-api/cert/queryCert
+==============================================================================
+--- 请求头 ---
+  Accept: application/json
+  Content-Type: application/x-www-form-urlencoded
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 9; 25102RKBEC Build/PQ3B.190801.11251459)
+  Host: cert.talkyun.com.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+  Content-Length: 54
+--- 请求体 ---
+sign=bbc9ad715670108e1ed9bfd5a63484b1&userid=884521967

@@ -1,0 +1,21 @@
+{
+ "ci": "93",
+ "cv": "4.2.8.1895",
+ "di": "9edcca03040a913125e3c969dcfd9601",
+ "ek": "HHaOmZIYC8NZCsKTA7oOumNXpOH2ZKW3",
+ "head": {
+  "appId": "109",
+  "appVersion": "1.0",
+  "channelId": "208",
+  "channelSdkVersion": "dj2.0-4.0.0",
+  "talkwebSdkVersion": "3.0.0"
+ },
+ "kr": "1",
+ "li": "f655257aaf00e9a8138f34ba05382ec9",
+ "oi": "109208X160188963",
+ "pi": "",
+ "r": "1422625485",
+ "s": "c2b0066bdc0dcf324f898109f7d70aed",
+ "t": "<JWT>",
+ "ui": ""
+}

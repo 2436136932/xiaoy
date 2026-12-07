@@ -1,0 +1,26 @@
+
+==============================================================================
+[171] 13:31:27  POST http://cloudpvz2android.ditwan.cn/index.php
+==============================================================================
+--- 请求头 ---
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; 2509FPN0BC Build/UQ1A.240205.11021056)
+  Content-Type: multipart/form-data; boundary=_{{}}_
+  Content-Length: 341
+  eu: 
+  Host: cloudpvz2android.ditwan.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+--- 请求体 ---
+--_{{}}_
+Content-Disposition: form-data; name="req"
+
+V1270
+--_{{}}_
+Content-Disposition: form-data; name="e"
+
+VMbq7N6tJGm7jVsOb_CMXfoGYi8hU5o4-6wRfmsOFVUVkxL_UX9rpo5WJDdOs_q7Ku_9lGh_iCPYv7ECknQnt7EKLPSnfqf7ELN9BUg3Efi9cTDqiKidAzAFyq0nCT_JvNuWGQAS9E8LmJ2xrwNxeA,,
+--_{{}}_
+Content-Disposition: form-data; name="ev"
+
+3
+--_{{}}_--

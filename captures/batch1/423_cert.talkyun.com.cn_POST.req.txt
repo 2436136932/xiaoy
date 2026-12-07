@@ -1,0 +1,14 @@
+
+==============================================================================
+[423] 14:52:23  POST http://cert.talkyun.com.cn/ad-api/cert/updateuserinfo
+==============================================================================
+--- 请求头 ---
+  Accept: application/json
+  Content-Type: application/x-www-form-urlencoded
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 9; 25102RKBEC Build/PQ3B.190801.11251459)
+  Host: cert.talkyun.com.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+  Content-Length: 128
+--- 请求体 ---
+appid=109&sign=81bfa1669799e1c560860b34f08757cc&deviceid=2c018c930d8c1f75&userid=884521967&channeluserid=160188963&channelid=208

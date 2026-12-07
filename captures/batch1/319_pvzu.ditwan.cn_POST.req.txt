@@ -1,0 +1,16 @@
+
+==============================================================================
+[319] 13:47:57  POST https://pvzu.ditwan.cn/user/login
+==============================================================================
+--- 请求头 ---
+  Authorization: 
+  x-timestamp: 1795758477
+  x-sign: dd0f30424bbf22290ec538efaed1fa11
+  Content-Type: application/json; charset=utf-8
+  Content-Length: 489
+  Host: pvzu.ditwan.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+  User-Agent: okhttp/4.9.3
+--- 请求体 ---
+{"account":"160188963","phone":"-1","login_type":3,"token":"<JWT>","code":"-1","password":"-1","app_id":1001,"channel_id":208,"device_type":1,"device_id":"<DEVICE_ID>","sdk_version":"4.2.81895","device_name":"XIAOMI 2509FPN0BC"}

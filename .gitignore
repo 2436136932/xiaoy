@@ -1,0 +1,9 @@
+﻿# 忽略规则
+*.so
+*.apk
+*.zip
+*.exe
+*.pyc
+__pycache__/
+*.log
+*.err

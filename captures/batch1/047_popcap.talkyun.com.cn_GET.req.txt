@@ -1,0 +1,12 @@
+
+==============================================================================
+[47] 09:41:04  GET https://popcap.talkyun.com.cn/gameweb/sendPvzTwinfo?appid=109&channleid=208&twuserid=&channleuserid=160188963&imei=<DEVICE_ID>&imsi=<DEVICE_ID>&deviceid=aec3a9c2d829e8552e4c84731eae3720&userid=884521967&characterid=Aaec374366456a5bfa9
+==============================================================================
+--- 请求头 ---
+  Content-Type: application/json
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; 2509FPN0BC Build/UQ1A.240205.11021056)
+  Host: popcap.talkyun.com.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+--- 请求体 ---
+  (空)

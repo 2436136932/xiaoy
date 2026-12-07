@@ -1,0 +1,13 @@
+
+==============================================================================
+[92] 13:22:14  POST https://pvz2androidtga.talkyun.com.cn/pvz2h5logs/tologs
+==============================================================================
+--- 请求头 ---
+  Content-Type: application/json; charset=utf-8
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; 2509FPN0BC Build/UQ1A.240205.11021056)
+  Host: pvz2androidtga.talkyun.com.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+  Content-Length: 214
+--- 请求体 ---
+{"message":"2026-11-27 13:22:14|10999|Android|MbXucxbHgB|MbXucxbHgB|MbXucxbHgB|com.popcap.pvz2cthdbk_208||4.2.8|b065a09a9ac7854578b96615a609eb5f|8|208|MbXucxbHgB|40.0|884521967|WIFI|XIAOMI2509FPN0BC","key":"10999"}

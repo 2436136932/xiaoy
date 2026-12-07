@@ -1,0 +1,11 @@
+
+==============================================================================
+[34] 09:41:01  GET http://profileintelligent.ditwan.cn/new_pvz2_android/profile/pvz2_nb_1.txt
+==============================================================================
+--- 请求头 ---
+  User-Agent: Dalvik/2.1.0 (Linux; U; Android 14; 2509FPN0BC Build/UQ1A.240205.11021056)
+  Host: profileintelligent.ditwan.cn
+  Connection: Keep-Alive
+  Accept-Encoding: gzip
+--- 请求体 ---
+  (空)
